@@ -34,6 +34,10 @@
     </Reference>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Content\textures\pipelines\vials\halving_metallurgy_campaign\reactive_lead\" />
+  </ItemGroup>
+
   <ProjectExtensions><VisualStudio><UserProperties puzzles_4hmc_1campaign_1jsonc__JsonSchema="" /></VisualStudio></ProjectExtensions>
 
 </Project>

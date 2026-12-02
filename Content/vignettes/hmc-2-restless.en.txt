@@ -1,0 +1,10 @@
+﻿Title: Guest Bedroom
+Background: textures/cinematic/backgrounds/halving_metallurgy_campaign/bedroom
+Portraits: Pier, Saverio
+
+Saverio: A new metal.
+Saverio: How would one create a new metal.
+Saverio: "Annihilating" a metal doesn't seem to do it.
+Saverio: But what about... Maybe that... oh this'll be difficult...
+Pier: Saverio, get some sleep, or at least write down whatever you're mumbling about quietly.
+Saverio: Was I thinking aloud again? Yeah I'll get the quill...

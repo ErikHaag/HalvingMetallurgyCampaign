@@ -1,0 +1,282 @@
+﻿{
+    "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
+    "Id": "hmc-1-fragant-incenses",
+    "Name": "halving_metallurgy_campaign.campaign.chapter1.incenses_puzzle",
+    "Permissions": "BaronWheel, CoreTools, Duplication, Projection, Rejection",
+    "Inputs": [
+        {
+            "Name": "Elemental Copper",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:copper"
+                }
+            }
+        },
+        {
+            "Name": "Elemental Salt",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:salt"
+                }
+            }
+        }
+    ],
+    "Outputs": [
+        {
+            "Name": "halving_metallurgy_campaign.molecules.golden_ford",
+            "Atoms": {
+                "-1,1": {
+                    "Type": "om:gold"
+                },
+                "0,1": {
+                    "Type": "om:water"
+                },
+                "0,0": {
+                    "Type": "om:earth"
+                },
+                "1,0": {
+                    "Type": "om:water"
+                }
+            },
+            "Bonds": [
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": -1,
+                        "R": 1
+                    },
+                    "Pos2": {
+                        "Q": 0,
+                        "R": 1
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 1
+                    },
+                    "Pos2": {
+                        "Q": 0,
+                        "R": 0
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": 0
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.autumn_forest",
+            "Atoms": {
+                "-1,2": {
+                    "Type": "om:earth"
+                },
+                "-1,1": {
+                    "Type": "om:copper"
+                },
+                "0,0": {
+                    "Type": "om:earth"
+                },
+                "1,0": {
+                    "Type": "om:fire"
+                }
+            },
+            "Bonds": [
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": -1,
+                        "R": 2
+                    },
+                    "Pos2": {
+                        "Q": -1,
+                        "R": 1
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": -1,
+                        "R": 1
+                    },
+                    "Pos2": {
+                        "Q": 0,
+                        "R": 0
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": 0
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.winds_of_jupiter",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:tin"
+                },
+                "-1,1": {
+                    "Type": "om:air"
+                },
+                "0,1": {
+                    "Type": "om:fire"
+                },
+                "1,0": {
+                    "Type": "om:air"
+                }
+            },
+            "Bonds": [
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": -1,
+                        "R": 1
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 0,
+                        "R": 1
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": 0
+                    }
+                }
+            ]
+        }
+    ],
+    "ProductionInfo": {
+        "Chambers": [
+            {
+                "Name": "MediumWide",
+                "Pos": {
+                    "Q": -2,
+                    "R": -2
+                }
+            },
+            {
+                "Name": "MediumWide",
+                "Pos": {
+                    "Q": 1,
+                    "R": 2
+                }
+            }
+        ],
+        "Conduits": [
+            {
+                "Hexes": [
+                    {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    {
+                        "Q": 1,
+                        "R": 0
+                    }
+                ],
+                "Pos1": {
+                    "Q": 2,
+                    "R": 0
+                },
+                "Pos2": {
+                    "Q": -3,
+                    "R": 0
+                }
+            }
+        ],
+        "Vial": [
+            {
+                "Pos": {
+                    "Q": -8,
+                    "R": 4
+                },
+                "TopConnected": true,
+                "Textures": [
+                    {
+                        "Primary": "textures/pipelines/vials/generic/empty",
+                        "Secondary": "textures/pipelines/vials/generic/empty"
+                        //"Primary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/full",
+                        //"Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/draining"
+                    },
+                    {
+                        "Primary": "textures/pipelines/vials/elemental_salt/full",
+                        "Secondary": "textures/pipelines/vials/elemental_salt/draining"
+                    }
+                ]
+            },
+            {
+                "Pos": {
+                    "Q": 3,
+                    "R": -4
+                },
+                "TopConnected": false,
+                "Textures": [
+                    {
+                        "Primary": "textures/pipelines/vials/generic/empty",
+                        "Secondary": "textures/pipelines/vials/generic/empty"
+                    },
+                    {
+                        "Primary": "textures/pipelines/vials/generic/empty",
+                        "Secondary": "textures/pipelines/vials/generic/empty"
+                    },
+                    {
+                        "Primary": "textures/pipelines/vials/generic/empty",
+                        "Secondary": "textures/pipelines/vials/generic/empty"
+                    }
+                ]
+            }
+        ]
+    }
+}

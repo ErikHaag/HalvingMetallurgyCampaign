@@ -5,15 +5,26 @@
     "campaign": {
         "title": "Divide and Conquer",
         "chapter1": {
-            "name": "A Quick Detour",
+            "name": "The Path to Soria",
             "intro": "A Message from the 4th Wall",
             "escape": "Uncaged",
             "pugano": "Pugano Transformer",
-            "pugano_puzzle": "I. Pugano Transformer"
+            "pugano_puzzle": "I. Pugano Transformer",
+            "incenses": "Fragrant Incenses",
+            "incenses_puzzle": "II. Fragrant Incenses",
+            "dusty": "A Dusty Abode"
+        },
+        "chapter2": {
+            "name": "Saverio's Bluff",
+            "location": "Vial Storage Room, House Soria",
+            "restless": "Restless"
         }
     },
     "molecules": {
-        "chunky_lead": "Chunky Lead"
+        "chunky_lead": "Chunky Lead",
+        "golden_ford": "Golden Ford",
+        "autumn_forest": "Autumn Forest",
+        "winds_of_jupiter": "Jovian Winds"
     }
   }
 }

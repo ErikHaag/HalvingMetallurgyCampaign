@@ -1,0 +1,22 @@
+﻿Title: Vial Storage Room #3
+Background: textures/cinematic/backgrounds/halving_metallurgy_campaign/storage_room_dusty
+Portraits: Clara
+
+Clara: Hang on, I'll get the door.
+Action: Enter, Saverio
+Saverio: \*huff\* \*huff\*
+Action: Enter, Pier
+Pier: Saverio, I should be the one out of breath.
+Saverio: Going up and down stairs like that -- \*huff\*
+Saverio: Not fun, not fun at all.
+Pier: Clara, you wouldn't happen have a broom anywhere nearby?
+Clara: If there is one, it'll be in the opposing corner.
+Saverio: Wow, that's a lot of vials just sitting here.
+Saverio: Most of them are filled, who was the last person down here? Do you know?
+Clara: I'm not certain but I can hazard a guess.
+Clara: Want me to go grab him?
+Pier: Didn't you say your alchemists were "very busy"?
+Clara: That is true, I suppose I can just tell them you're here.
+Clara: By the way, if you need more vials or glassware, you have some of the best glassworkers at your disposal.
+Clara: They are quite bored as of late, I'm sure they'd appreciate a vist.
+Saverio: Excellent, We thank you kindly.

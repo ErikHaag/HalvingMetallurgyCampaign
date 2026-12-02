@@ -84,7 +84,52 @@
                         "Type": "Single",
                         "Id": "hmc-1-escape"
                     },
+                    "Music": "music/Solving8",
+                    "Fanfare": "sounds/fanfare_solving1",
                     "Puzzle": "hmc-1-pugano-transformer"
+                },
+                {
+                    "Id": "hmc-1-incenses",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter1.incenses",
+                    "Type": "Puzzle",
+                    "Vignette": true,
+                    "UnlockRequirement": {
+                        "Type": "Single",
+                        "Id": "hmc-1-pugano"
+                    },
+                    "Music": "music/Solving7",
+                    "Fanfare": "sounds/fanfare_solving1",
+                    "Puzzle": "hmc-1-fragrant-incenses"
+                },
+                {
+                    "Id": "hmc-1-dusty",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter1.dusty",
+                    "Type": "Cutscene",
+                    "Vignette": true,
+                    "UnlockRequirement": {
+                        "Type": "Single",
+                        "Id": "hmc-1-incenses"
+                    },
+                    "Music": "music/Story1"
+                }
+            ]
+        },
+        {
+            "Title": "Chapter 1",
+            "Name": "halving_metallurgy_campaign.campaign.chapter2.name",
+            "Location": "halving_metallurgy_campaign.campaign.chapter2.location",
+            "Alignment": "Left",
+            "Items": [
+                {
+                    "Id": "hmc-2-restless",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter2.restless",
+                    "Type": "Cutscene",
+                    "Vignette": true,
+                    "UnlockRequirement": {
+                        "Type": "Single",
+                        "Id": "hmc-1-dusty"
+                    },
+                    "Music": "music/Story1"
                 }
             ]
         }

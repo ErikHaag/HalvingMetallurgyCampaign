@@ -1,4 +1,5 @@
 ﻿{
+    "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
     "Id": "hmc-1-pugano-transformer",
     "Name": "halving_metallurgy_campaign.campaign.chapter1.pugano_puzzle",
     "Permissions": "Projection, Division, CoreTools",
@@ -16,7 +17,7 @@
             },
             "Bonds": [
                 {
-                    "Types": ["om:standard"],
+                    "Types": [ "om:standard" ],
                     "Pos1": {
                         "Q": 0,
                         "R": 0
@@ -42,7 +43,7 @@
             },
             "Bonds": [
                 {
-                    "Types": ["om:standard"],
+                    "Types": [ "om:standard" ],
                     "Pos1": {
                         "Q": 0,
                         "R": 0
@@ -75,8 +76,8 @@
                 "TopConnected": true,
                 "Textures": [
                     {
-                        "Primary": "textures/pipelines/vials/generic/empty",
-                        "Secondary" : "textures/pipelines/vials/generic/empty"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/reactive_lead/full",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/reactive_lead/draining"
                     }
                 ]
             },
@@ -88,8 +89,8 @@
                 "TopConnected": false,
                 "Textures": [
                     {
-                        "Primary": "textures/pipelines/vials/generic/empty",
-                        "Secondary" : "textures/pipelines/vials/generic/empty"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/chunky_lead/empty",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/chunky_lead/filling"
                     }
                 ]
             }
