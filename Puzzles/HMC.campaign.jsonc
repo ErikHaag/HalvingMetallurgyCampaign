@@ -118,7 +118,8 @@
             "Title": "Chapter 1",
             "Name": "halving_metallurgy_campaign.campaign.chapter2.name",
             "Location": "halving_metallurgy_campaign.campaign.chapter2.location",
-            "Alignment": "Left",
+            "Background": "textures/puzzle_select/halving_metallurgy_campaign/storage_room",
+            "Alignment": "Right",
             "Items": [
                 {
                     "Id": "hmc-2-restless",
@@ -130,6 +131,57 @@
                         "Id": "hmc-1-dusty"
                     },
                     "Music": "music/Story1"
+                },
+                {
+                    "Id": "hmc-2-wild-idea",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter2.wild_idea",
+                    "Type": "Letter",
+                    "Vignette": true,
+                    "UnlockRequirement": {
+                        "Type": "Single",
+                        "Id": "hmc-2-restless"
+                    },
+                    "Document": {
+                        "Items": [
+                            {
+                                "Texture": "textures/documents/halving_metallurgy_campaign/tall_letter",
+                                "Alignment": "Center"
+                            },
+                            {
+                                "Texture": "textures/documents/halving_metallurgy_campaign/tall_letter_overlay",
+                                "Alignment": "Center"
+                            },
+                            {
+                                "Section": 0,
+                                "Alignment": "TopEdge",
+                                "Font": "Cormorant 22.5",
+                                "Offset": {
+                                    "X": 0,
+                                    "Y": 350
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 1,
+                                "Alignment": "LeftEdge",
+                                "Offset": {
+                                    "X": -100,
+                                    "Y": 200
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            }
+                        ]
+                    }
                 }
             ]
         }

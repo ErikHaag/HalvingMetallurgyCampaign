@@ -17,7 +17,8 @@
         "chapter2": {
             "name": "Saverio's Bluff",
             "location": "Vial Storage Room, House Soria",
-            "restless": "Restless"
+            "restless": "Restless",
+            "wild_idea": "The Wild Idea"
         }
     },
     "molecules": {
