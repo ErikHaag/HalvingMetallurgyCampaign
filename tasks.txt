@@ -3,9 +3,9 @@ Tasks:
 * intermediary --onlyOnChange
 * newMod -name "HalvingMetallurgyCampaign"
 * copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\modMeta.jsonc"
-* copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\bin\Debug\net10.0\TemplateMod.dll"
-* copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\bin\Debug\net10.0\TemplateMod.pdb"
-* copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\bin\Debug\net10.0\TemplateMod.xml"
+* copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\bin\Debug\net10.0\HalvingMetallurgyCampaign.dll"
+* copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\bin\Debug\net10.0\HalvingMetallurgyCampaign.pdb"
+* copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\bin\Debug\net10.0\HalvingMetallurgyCampaign.xml"
 * copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\Content"
 * copy -toMod "HalvingMetallurgyCampaign" -from "C:\Users\green\source\repos\ErikHaag\HalvingMetallurgyCampaign\Puzzles"
 * devMerge --onlyOnChange --mergeXML -id "halving_metallurgy_campaign" -nameOverride "DevLightning_HalvingMetallurgyCampaign.dll"

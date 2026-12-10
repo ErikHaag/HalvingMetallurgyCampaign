@@ -23,6 +23,10 @@
             "halves_intro_puzzle": "III. The Glyph of Halves"
         }
     },
+    "error": {
+        "unknown_element": "An unknown proxy has been found, attempting to approximate...",
+        "approximation_failure": "Unknown proxy, failed to approximate."
+    },
     "molecules": {
         "chunky_lead": "Chunky Lead",
         "golden_ford": "Golden Ford",

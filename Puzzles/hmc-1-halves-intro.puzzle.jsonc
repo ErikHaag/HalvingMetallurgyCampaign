@@ -3,6 +3,9 @@
     "Id": "hmc-1-halves-intro",
     "Name": "halving_metallurgy_campaign.campaign.chapter1.halves_intro_puzzle",
     "Permissions": "CoreTools",
+    "CustomPermissions": [
+        "halving_metallurgy:harmony"
+    ],
     "Inputs": [
         {
             "Name": "Elemental Quicksilver",
@@ -44,5 +47,21 @@
                 "Y": -39
             }
         }
-    ]
+    ],
+    "PresetParts": [
+        {
+            "Id": "halving_metallurgy:halves",
+            "Pos": {
+                "Q": 0,
+                "R": 0
+            },
+            "Rotation": 0,
+            "IsFixed": true
+        }
+    ],
+    "Components": {
+        "halving_metallurgy_campaign:visual_modifier_root": {
+            "Modifier": 0
+        }
+    }
 }

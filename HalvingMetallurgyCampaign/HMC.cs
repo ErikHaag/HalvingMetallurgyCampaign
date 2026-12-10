@@ -1,4 +1,5 @@
-﻿using Quintessential;
+﻿using HalvingMetallurgyCampaign.Components;
+using Quintessential;
 
 namespace HalvingMetallurgyCampaign;
 
@@ -16,9 +17,13 @@ public class HMC : QuintessentialMod, IDataMod {
     public override void LoadContent() {
         if (!PuzzleSelectScreen.HasDRM())
         {
-            Instance.Log.Warn("[HMC] Unbought DLC: De Re Metallica.");
+            Instance.Log.Warn("Unbought DLC: De Re Metallica.");
         }
-
+        Instance.Log.Info("Registering Components");
+        HalfMetalFacade.Init();
+        HalfMetalFacader.Init();
+        VisualModifierRoot.Register();
+        Instance.Log.Info("Ok.");
     }
     public override void LoadCompatContent() { }
     public override void FinaliseContent() { }
