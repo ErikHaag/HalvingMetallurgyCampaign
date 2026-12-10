@@ -1,0 +1,48 @@
+{
+    "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
+    "Id": "hmc-1-halves-intro",
+    "Name": "halving_metallurgy_campaign.campaign.chapter1.halves_intro_puzzle",
+    "Permissions": "CoreTools",
+    "Inputs": [
+        {
+            "Name": "Elemental Quicksilver",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:quicksilver"
+                }
+            }
+        },
+        {
+            "Name": "Elemental Lead",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:lead"
+                }
+            }
+        }
+    ],
+    "Outputs": [
+        {
+            "Name": "Elemental Iron",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:iron"
+                }
+            }
+        }
+    ],
+    "Notes": [
+        {
+            "RenderMode": 1,
+            "VisibilityMode": 0,
+            "Points": [
+                "halving_metallurgy_campaign.notes.harmony",
+                "halving_metallurgy_campaign.notes.harold_green"
+            ],
+            "Pos": {
+                "X": 355,
+                "Y": -39
+            }
+        }
+    ]
+}

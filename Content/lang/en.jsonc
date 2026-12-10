@@ -4,7 +4,7 @@
     "description": "An unofficial sequel to DRM.",
     "campaign": {
         "title": "Divide and Conquer",
-        "chapter1": {
+        "chapter0": {
             "name": "The Path to Soria",
             "intro": "A Message from the 4th Wall",
             "escape": "Uncaged",
@@ -14,11 +14,13 @@
             "incenses_puzzle": "II. Fragrant Incenses",
             "dusty": "A Dusty Abode"
         },
-        "chapter2": {
+        "chapter1": {
             "name": "Saverio's Bluff",
             "location": "Vial Storage Room, House Soria",
             "restless": "Restless",
-            "wild_idea": "The Wild Idea"
+            "wild_idea": "The Wild Idea",
+            "halves_intro": "A Few Days Later",
+            "halves_intro_puzzle": "III. The Glyph of Halves"
         }
     },
     "molecules": {
@@ -26,6 +28,10 @@
         "golden_ford": "Golden Ford",
         "autumn_forest": "Autumn Forest",
         "winds_of_jupiter": "Jovian Winds"
+    },
+    "notes": {
+        "harmony": "The Glyph of Harmony is the in-house version of the Glyph of Equilibrium, please enjoy!",
+        "harold_green": "- Harold Green"
     }
   }
 }

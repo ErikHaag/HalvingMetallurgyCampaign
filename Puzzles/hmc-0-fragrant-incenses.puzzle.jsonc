@@ -1,7 +1,7 @@
 ﻿{
     "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
-    "Id": "hmc-1-fragant-incenses",
-    "Name": "halving_metallurgy_campaign.campaign.chapter1.incenses_puzzle",
+    "Id": "hmc-0-fragant-incenses",
+    "Name": "halving_metallurgy_campaign.campaign.chapter0.incenses_puzzle",
     "Permissions": "BaronWheel, CoreTools, Duplication, Projection, Rejection",
     "Inputs": [
         {

@@ -10,8 +10,8 @@
             "Alignment": "Left",
             "Items": [
                 {
-                    "Id": "hmc-1-intro",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter1.intro",
+                    "Id": "hmc-0-intro",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter0.intro",
                     "Type": "Letter",
                     "Vignette": true,
                     "Document": {
@@ -65,50 +65,50 @@
                     }
                 },
                 {
-                    "Id": "hmc-1-escape",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter1.escape",
+                    "Id": "hmc-0-escape",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter0.escape",
                     "Type": "Cutscene",
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Many",
-                        "Ids": [ "hmc-1-intro", "drm-doc-posting" ]
+                        "Ids": [ "hmc-0-intro", "drm-doc-posting" ]
                     },
                     "Music": "music/Story1"
                 },
                 {
-                    "Id": "hmc-1-pugano",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter1.pugano",
+                    "Id": "hmc-0-pugano",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter0.pugano",
                     "Type": "Puzzle",
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Single",
-                        "Id": "hmc-1-escape"
+                        "Id": "hmc-0-escape"
                     },
                     "Music": "music/Solving8",
                     "Fanfare": "sounds/fanfare_solving1",
-                    "Puzzle": "hmc-1-pugano-transformer"
+                    "Puzzle": "hmc-0-pugano-transformer"
                 },
                 {
-                    "Id": "hmc-1-incenses",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter1.incenses",
+                    "Id": "hmc-0-incenses",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter0.incenses",
                     "Type": "Puzzle",
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Single",
-                        "Id": "hmc-1-pugano"
+                        "Id": "hmc-0-pugano"
                     },
                     "Music": "music/Solving7",
                     "Fanfare": "sounds/fanfare_solving1",
-                    "Puzzle": "hmc-1-fragrant-incenses"
+                    "Puzzle": "hmc-0-fragrant-incenses"
                 },
                 {
-                    "Id": "hmc-1-dusty",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter1.dusty",
+                    "Id": "hmc-0-dusty",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter0.dusty",
                     "Type": "Cutscene",
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Single",
-                        "Id": "hmc-1-incenses"
+                        "Id": "hmc-0-incenses"
                     },
                     "Music": "music/Story1"
                 }
@@ -116,30 +116,30 @@
         },
         {
             "Title": "Chapter 1",
-            "Name": "halving_metallurgy_campaign.campaign.chapter2.name",
-            "Location": "halving_metallurgy_campaign.campaign.chapter2.location",
+            "Name": "halving_metallurgy_campaign.campaign.chapter1.name",
+            "Location": "halving_metallurgy_campaign.campaign.chapter1.location",
             "Background": "textures/puzzle_select/halving_metallurgy_campaign/storage_room",
             "Alignment": "Right",
             "Items": [
                 {
-                    "Id": "hmc-2-restless",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter2.restless",
+                    "Id": "hmc-1-restless",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter1.restless",
                     "Type": "Cutscene",
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Single",
-                        "Id": "hmc-1-dusty"
+                        "Id": "hmc-0-dusty"
                     },
                     "Music": "music/Story1"
                 },
                 {
-                    "Id": "hmc-2-wild-idea",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter2.wild_idea",
+                    "Id": "hmc-1-wild-idea",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter1.wild_idea",
                     "Type": "Letter",
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Single",
-                        "Id": "hmc-2-restless"
+                        "Id": "hmc-1-restless"
                     },
                     "Document": {
                         "Items": [
@@ -168,10 +168,101 @@
                             },
                             {
                                 "Section": 1,
-                                "Alignment": "LeftEdge",
+                                "Alignment": "BottomEdge",
+                                "Font": "Crimson 16.5",
                                 "Offset": {
-                                    "X": -100,
-                                    "Y": 200
+                                    "X": 151,
+                                    "Y": 256
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 2,
+                                "Alignment": "TopLeft",
+                                "Font": "Crimson 12",
+                                "Offset": {
+                                    "X": -245,
+                                    "Y": 80
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 3,
+                                "Alignment": "TopLeft",
+                                "Font": "Crimson 12",
+                                "Offset": {
+                                    "X": 125,
+                                    "Y": -70
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 4,
+                                "Alignment": "TopLeft",
+                                "Font": "Crimson 12",
+                                "Offset": {
+                                    "X": -250,
+                                    "Y": -110
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 5,
+                                "Alignment": "TopLeft",
+                                "Font": "Crimson 12",
+                                "Offset": {
+                                    "X": -110,
+                                    "Y": -175
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 6,
+                                "Alignment": "TopRight",
+                                "Font": "Crimson 12",
+                                "Offset": {
+                                    "X": 140,
+                                    "Y": -325
+                                },
+                                "Color": {
+                                    "R": 0.137,
+                                    "G": 0.094,
+                                    "B": 0.078,
+                                    "A": 1
+                                }
+                            },
+                            {
+                                "Section": 7,
+                                "Alignment": "BottomEdge",
+                                "Font": "Crimson 15",
+                                "Offset": {
+                                    "X": 150,
+                                    "Y": -400
                                 },
                                 "Color": {
                                     "R": 0.137,
@@ -182,6 +273,15 @@
                             }
                         ]
                     }
+                },
+                {
+                    "Id": "hmc-1-halves-intro",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter1.halves_intro",
+                    "Type": "Puzzle",
+                    "Music": "music/Solving5",
+                    "Fanfare": "sounds/fanfare_solving5",
+                    "Vignette": true,
+                    "Puzzle": "hmc-1-halves-intro"
                 }
             ]
         }

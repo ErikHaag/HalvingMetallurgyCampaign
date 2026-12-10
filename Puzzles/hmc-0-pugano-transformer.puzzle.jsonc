@@ -1,7 +1,7 @@
 ﻿{
     "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
-    "Id": "hmc-1-pugano-transformer",
-    "Name": "halving_metallurgy_campaign.campaign.chapter1.pugano_puzzle",
+    "Id": "hmc-0-pugano-transformer",
+    "Name": "halving_metallurgy_campaign.campaign.chapter0.pugano_puzzle",
     "Permissions": "Projection, Division, CoreTools",
     "CustomPersmissions": [],
     "Inputs": [

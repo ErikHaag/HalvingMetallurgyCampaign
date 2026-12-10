@@ -1,0 +1,19 @@
+[DO NOT PARSE]
+
+*Goal: Create a new metal*
+#Glyph of Division
+#These 2 cases don't follow the pattern,
+which would _imply_ more metals
+don't exist.
+
+Could there be some unmentioned assumption,
+or even another effect that would cause this?
+#Something weird _starts_
+to happen, but then
+the glyph breaks
+#What if I use projection to _capture_ the annihilate
+of quicksilver? Would that even work?
+#Too close, concerned about recombination
+#Splits the quicksilver into two *halves*
+and can quickly separate them
+#Perfect!
