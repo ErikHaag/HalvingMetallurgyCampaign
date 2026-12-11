@@ -25,25 +25,21 @@ public class HalfMetalFacader : ISimComponent
         {
             foreach (var a in m.GetAtoms())
             {
-                if (a.Value.atomType.Id.namespc != "halving_metallurgy")
+                if (a.Value.atomType.Id.namespc != "halving_metallurgy_campaign")
                 {
                     continue;
                 }
 
-                if (a.Value.atomType.Id.name is "beryl" or "osmium")
+                if (a.Value.atomType.Id.name == "faux_osmium")
                 {
                     sim.solutionEditor.HandleSimulationError(sim.solutionEditor.GetClampedCycleTime(), errorEngine, [HexGrid.standardGrid.ToPixelCoords(a.Key)]);
                     return;
                 }
 
-                if (a.Value.atomType.Id.name is "wolfram" or "vulcan" or "nickel" or "zinc" or "sednum")
+                if (!displayedWarning && a.Value.atomType.Id.name == "faux_wolfram")
                 {
-                    if (!displayedWarning)
-                    {
-                        HMC.Instance.Log.Warn(errorConsole);
-                        displayedWarning = true;
-                    }
-                    a.Value.AddComponentSafe(HalfMetalFacade.Id, static () => new HalfMetalFacade());
+                    HMC.Instance.Log.Warn(errorConsole);
+                    displayedWarning = true;
                 }
             }
         }

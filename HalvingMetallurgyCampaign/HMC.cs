@@ -19,8 +19,9 @@ public class HMC : QuintessentialMod, IDataMod {
         {
             Instance.Log.Warn("Unbought DLC: De Re Metallica.");
         }
+        Atoms.Init();
         Instance.Log.Info("Registering Components");
-        HalfMetalFacade.Init();
+        HalfMetalFacade.Register();
         HalfMetalFacader.Init();
         VisualModifierRoot.Register();
         Instance.Log.Info("Ok.");

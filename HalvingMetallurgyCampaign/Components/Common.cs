@@ -1,5 +1,4 @@
 ﻿using Quintessential.Components;
-using System;
 
 namespace HalvingMetallurgyCampaign.Components;
 

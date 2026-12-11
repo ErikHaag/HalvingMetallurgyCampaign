@@ -1,0 +1,16 @@
+{
+    "halving_metallurgy:$successor_half": {
+        "halving_metallurgy_campaign:faux_beryl": "halving_metallurgy_campaign:faux_lead",
+        "halving_metallurgy_campaign:faux_lead": "halving_metallurgy_campaign:faux_wolfram",
+        "halving_metallurgy_campaign:faux_wolfram": "halving_metallurgy_campaign:faux_tin",
+        "halving_metallurgy_campaign:faux_tin": "halving_metallurgy_campaign:faux_vulcan",
+        "halving_metallurgy_campaign:faux_vulcan": "halving_metallurgy_campaign:faux_iron",
+        "halving_metallurgy_campaign:faux_iron": "halving_metallurgy_campaign:faux_nickel",
+        "halving_metallurgy_campaign:faux_nickel": "halving_metallurgy_campaign:faux_copper",
+        "halving_metallurgy_campaign:faux_copper": "halving_metallurgy_campaign:faux_zinc",
+        "halving_metallurgy_campaign:faux_zinc": "halving_metallurgy_campaign:faux_silver",
+        "halving_metallurgy_campaign:faux_silver": "halving_metallurgy_campaign:faux_sednum",
+        "halving_metallurgy_campaign:faux_sednum": "halving_metallurgy_campaign:faux_gold",
+        "halving_metallurgy_campaign:faux_gold": "halving_metallurgy_campaign:faux_osmium"
+    }
+}

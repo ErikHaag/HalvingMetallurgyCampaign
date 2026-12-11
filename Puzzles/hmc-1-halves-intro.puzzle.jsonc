@@ -19,7 +19,7 @@
             "Name": "Elemental Lead",
             "Atoms": {
                 "0,0": {
-                    "Type": "om:lead"
+                    "Type": "halving_metallurgy_campaign:faux_lead"
                 }
             }
         }
@@ -29,7 +29,7 @@
             "Name": "Elemental Iron",
             "Atoms": {
                 "0,0": {
-                    "Type": "om:iron"
+                    "Type": "halving_metallurgy_campaign:faux_iron"
                 }
             }
         }
