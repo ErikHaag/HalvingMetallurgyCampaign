@@ -202,7 +202,7 @@
             {
                 "Name": "MediumWide",
                 "Pos": {
-                    "Q": -2,
+                    "Q": -3,
                     "R": -2
                 }
             },
@@ -231,7 +231,7 @@
                     "R": 0
                 },
                 "Pos2": {
-                    "Q": -3,
+                    "Q": -4,
                     "R": 0
                 }
             }
@@ -245,20 +245,18 @@
                 "TopConnected": true,
                 "Textures": [
                     {
-                        "Primary": "textures/pipelines/vials/generic/empty",
-                        "Secondary": "textures/pipelines/vials/generic/empty"
-                        //"Primary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/full",
-                        //"Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/draining"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/full",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/draining"
                     },
                     {
-                        "Primary": "textures/pipelines/vials/elemental_salt/full",
-                        "Secondary": "textures/pipelines/vials/elemental_salt/draining"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_salt/full",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_salt/draining"
                     }
                 ]
             },
             {
                 "Pos": {
-                    "Q": 3,
+                    "Q": 2,
                     "R": -4
                 },
                 "TopConnected": false,

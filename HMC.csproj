@@ -36,6 +36,7 @@
 
   <ItemGroup>
     <Folder Include="Content\tags\" />
+    <Folder Include="Content\textures\pipelines\vials\halving_metallurgy_campaign\elemental_salt\" />
     <Folder Include="Content\textures\pipelines\vials\halving_metallurgy_campaign\reactive_lead\" />
   </ItemGroup>
 

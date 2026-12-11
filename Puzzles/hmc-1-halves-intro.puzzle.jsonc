@@ -4,6 +4,7 @@
     "Name": "halving_metallurgy_campaign.campaign.chapter1.halves_intro_puzzle",
     "Permissions": "CoreTools",
     "CustomPermissions": [
+        "halving_metallurgy:halves",
         "halving_metallurgy:harmony"
     ],
     "Inputs": [
@@ -48,17 +49,9 @@
             }
         }
     ],
-    "PresetParts": [
-        {
-            "Id": "halving_metallurgy:halves",
-            "Pos": {
-                "Q": 0,
-                "R": 0
-            },
-            "Rotation": 0,
-            "IsFixed": true
-        }
-    ],
+    "PartLimits": {
+        "halving_metallurgy:halves":  1
+    },
     "Components": {
         "halving_metallurgy_campaign:visual_modifier_root": {
             "Modifier": 0
