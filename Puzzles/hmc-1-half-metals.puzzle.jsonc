@@ -1,0 +1,96 @@
+{
+    "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
+    "Id": "hmc-1-half-metals",
+    "Name": "halving_metallurgy_campaign.campaign.chapter1.half_metals_puzzle",
+    "Permissions": "CoreTools, Purification, Rejection",
+    "CustomPermissions": [ "halving_metallurgy:halves", "halving_metallurgy:harmony" ],
+    "Inputs": [
+        {
+            "Name": "Elemental Quicksilver",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:quicksilver"
+                }
+            }
+        },
+        {
+            "Name": "Elemental Lead",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:lead"
+                }
+            }
+        },
+        {
+            "Name": "Elemental Iron",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:iron"
+                }
+            }
+        }
+    ],
+    "Outputs": [
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_beryl",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:beryl"
+                }
+            }
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_wolfram",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:wolfram"
+                }
+            }
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_vulcan",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:vulcan"
+                }
+            }
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_nickel",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:nickel"
+                }
+            }
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_zinc",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:zinc"
+                }
+            }
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_sednum",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:sednum"
+                }
+            }
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.elemental_osmium",
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:osmium"
+                }
+            }
+        }
+    ],
+    "Components": {
+        "lithos:tip_adder": {
+            "TipId": "halving_metallurgy_campaign:halves"
+        }
+    }
+}

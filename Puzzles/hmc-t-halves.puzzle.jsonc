@@ -1,0 +1,47 @@
+{
+    "Id": "hmc-t-halves",
+    "Name": "\u003CTIP-HALVES\u003E",
+    "Permissions": "CoreTools",
+    "CustomPermissions": [
+        "halving_metallurgy:halves"
+    ],
+    "Inputs": [
+        {
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:lead"
+                }
+            }
+        },
+        {
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:iron"
+                }
+            }
+        },
+        {
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:quicksilver"
+                }
+            }
+        },
+        {
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:zinc"
+                }
+            }
+        }
+    ],
+    "Outputs": [
+        {
+            "Atoms": {
+                "0,0": {
+                    "Type": "halving_metallurgy:osmium"
+                }
+            }
+        }
+    ]
+}

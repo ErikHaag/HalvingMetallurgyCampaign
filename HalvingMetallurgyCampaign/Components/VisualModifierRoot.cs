@@ -4,10 +4,15 @@ using Quintessential.Serialization;
 
 namespace HalvingMetallurgyCampaign.Components;
 
-public class VisualModifierRoot(int modifier = 0) : IPuzzleComponent
+public class VisualModifierRoot : IPuzzleComponent
 {
-    public int modifier = modifier;
-    private static readonly Codec<IPuzzleComponent> CODEC = Codec<IPuzzleComponent>.Create<int>(Codecs.INT.Seal<IPuzzleComponent>("Modifier", static (c) => ((VisualModifierRoot)c).modifier, 0), (f) => new VisualModifierRoot(f));
+    public int modifier;
+    private static readonly Codec<IPuzzleComponent> CODEC = Codec<IPuzzleComponent>.Create(
+        Codecs.INT.Seal<IPuzzleComponent>(
+            "Modifier", static (c) => ((VisualModifierRoot)c).modifier, 0
+        ),
+        static (f) => new VisualModifierRoot() { modifier = f }
+    );
 
     internal static void Register()
     {

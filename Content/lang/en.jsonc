@@ -20,7 +20,9 @@
             "restless": "Restless",
             "wild_idea": "The Wild Idea",
             "halves_intro": "A Few Days Later",
-            "halves_intro_puzzle": "III. The Glyph of Halves"
+            "halves_intro_puzzle": "III. The Glyph of Halves",
+            "half_metals": "Half Metals",
+            "half_metals_puzzle": "IV. Half Metals"
         }
     },
     "error": {
@@ -31,11 +33,21 @@
         "chunky_lead": "Chunky Lead",
         "golden_ford": "Golden Ford",
         "autumn_forest": "Autumn Forest",
-        "winds_of_jupiter": "Jovian Winds"
+        "winds_of_jupiter": "Jovian Winds",
+        "elemental_beryl": "Elemental Beryl",
+        "elemental_wolfram": "Elemental Wolfram",
+        "elemental_vulcan": "Elemental Vulcan",
+        "elemental_nickel": "Elemental Nickel",
+        "elemental_zinc": "Elemental Zinc",
+        "elemental_sednum": "Elemental Sednum",
+        "elemental_osmium": "Elemental Osmium"
     },
     "notes": {
         "harmony": "The Glyph of Harmony is the in-house version of the Glyph of Equilibrium, please enjoy!",
         "harold_green": "- Harold Green"
+    },
+    "tips": {
+        "halves": "The *glyph of halves* consumes an atom of quicksilver to half promote two atoms of metal to their next higher forms; *the metals need not match*.\n\nThe _half metals_ created in this process work with all metal glyphs."
     }
   }
 }

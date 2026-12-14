@@ -4,7 +4,7 @@
     "Chapters": [
         {
             "Title": "Prologue",
-            "Name": "halving_metallurgy_campaign.campaign.chapter1.name",
+            "Name": "halving_metallurgy_campaign.campaign.chapter0.name",
             "Location": "House Soria",
             "Background": "textures/puzzle_select/background_4",
             "Alignment": "Left",
@@ -282,6 +282,15 @@
                     "Fanfare": "sounds/fanfare_solving5",
                     "Vignette": true,
                     "Puzzle": "hmc-1-halves-intro"
+                },
+                {
+                    "Id": "hmc-1-half-metals",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter1.half_metals",
+                    "Type": "Puzzle",
+                    "Music": "music/Solving6",
+                    "Fanfare": "sounds/fanfare_solving6",
+                    "Vignette": true,
+                    "Puzzle": "hmc-1-half-metals"
                 }
             ]
         }

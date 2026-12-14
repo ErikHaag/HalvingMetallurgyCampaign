@@ -25,10 +25,12 @@ public class HMC : QuintessentialMod, IDataMod {
         HalfMetalFacader.Init();
         VisualModifierRoot.Register();
         Instance.Log.Info("Ok.");
+        Tips.RegisterTips();
+
     }
     public override void LoadCompatContent() { }
     public override void FinaliseContent() { }
 
-    public override void PostLoad() { }
-	public override void Unload() { }
+    public override void PostLoad() {}
+    public override void Unload() { }
 }

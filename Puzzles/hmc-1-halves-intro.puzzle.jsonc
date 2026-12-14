@@ -50,7 +50,7 @@
         }
     ],
     "PartLimits": {
-        "halving_metallurgy:halves":  1
+        "halving_metallurgy:halves": 1
     },
     "Components": {
         "halving_metallurgy_campaign:visual_modifier_root": {

@@ -12,7 +12,8 @@
         "quintessential_core": "[0.10.2,)",
         "quintessential_data": "[0.10.2,)",
         "quintessential_ui": "[0.10.2,)",
-        "halving_metallurgy": "[6.0.0,)"
+        "halving_metallurgy": "[6.0.0,)",
+        "lithos":  "[0.1.0,)"
     },
     "conflicts": []
 }

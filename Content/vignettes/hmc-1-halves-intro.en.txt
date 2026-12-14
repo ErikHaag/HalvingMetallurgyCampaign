@@ -2,16 +2,16 @@ Saverio: Pier, do you recall my mumbling a few nights ago?
 Pier: Uh-oh.
 Saverio: Take a look at my newest creation!
 Pier: What on Earth is _that?_
-Pier: Did you wield two Glyphs of Projection together?
+Pier: Did you graft two Glyphs of Projection together?
 Saverio: And Division, too. My original design, anyway.
-Pier: What does it do?
+Pier: What will it do?
 Saverio: We're about to find out.
 
 -----------
 
 Pier: The engine is *not* happy!
-Pier: Do you have some _curse_ with these things?
+Pier: Do you have some kind of _curse_ with these things?!
 Saverio: Maybe; but more importantly, see how the engine can't determine if that proxy is lead or tin?
-Pier: Yes. Is that a... new metal?
-Saverio: Presumably.
-Saverio: Alright, I'll stop the engine's suffering.
+Pier: Wait, did you just... create new metals out of _spite_?
+Saverio: I did promise Ravari that, but this idea was on the back burner well before that.
+Saverio: Anyways, we can turn off the engine for now, stop its suffering.
