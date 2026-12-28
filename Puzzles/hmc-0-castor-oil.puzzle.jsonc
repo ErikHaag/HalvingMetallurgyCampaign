@@ -1,8 +1,8 @@
 ﻿{
     "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
-    "Id": "hmc-0-fragant-incenses",
-    "Name": "halving_metallurgy_campaign.campaign.chapter0.incenses_puzzle",
-    "Permissions": "BaronWheel, CoreTools, Duplication, Projection, Rejection",
+    "Id": "hmc-0-castor-oil",
+    "Name": "halving_metallurgy_campaign.campaign.chapter0.castor_puzzle",
+    "Permissions": "BaronWheel, CoreTools, Duplication, Division",
     "Inputs": [
         {
             "Name": "Elemental Copper",
@@ -13,145 +13,53 @@
             }
         },
         {
-            "Name": "Elemental Salt",
+            "Name": "halving_metallurgy_campaign.molecules.stabilized_vitae",
             "Atoms": {
                 "0,0": {
+                    "Type": "om:vitae"
+                },
+                "1,0": {
                     "Type": "om:salt"
                 }
-            }
+            },
+            "Bonds": [
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": 0
+                    }
+                }
+            ]
         }
     ],
     "Outputs": [
         {
-            "Name": "halving_metallurgy_campaign.molecules.golden_ford",
+            "Name": "Castor Oil",
             "Atoms": {
                 "-1,1": {
-                    "Type": "om:gold"
+                    "Type":"om:vitae"
                 },
-                "0,1": {
-                    "Type": "om:water"
+                "0,-1": {
+                    "Type": "om:vitae"
                 },
-                "0,0": {
-                    "Type": "om:earth"
-                },
-                "1,0": {
-                    "Type": "om:water"
-                }
-            },
-            "Bonds": [
-                {
-                    "Types": [
-                        "om:standard"
-                    ],
-                    "Pos1": {
-                        "Q": -1,
-                        "R": 1
-                    },
-                    "Pos2": {
-                        "Q": 0,
-                        "R": 1
-                    }
-                },
-                {
-                    "Types": [
-                        "om:standard"
-                    ],
-                    "Pos1": {
-                        "Q": 0,
-                        "R": 1
-                    },
-                    "Pos2": {
-                        "Q": 0,
-                        "R": 0
-                    }
-                },
-                {
-                    "Types": [
-                        "om:standard"
-                    ],
-                    "Pos1": {
-                        "Q": 0,
-                        "R": 0
-                    },
-                    "Pos2": {
-                        "Q": 1,
-                        "R": 0
-                    }
-                }
-            ]
-        },
-        {
-            "Name": "halving_metallurgy_campaign.molecules.autumn_forest",
-            "Atoms": {
-                "-1,2": {
-                    "Type": "om:earth"
-                },
-                "-1,1": {
-                    "Type": "om:copper"
-                },
-                "0,0": {
-                    "Type": "om:earth"
-                },
-                "1,0": {
-                    "Type": "om:fire"
-                }
-            },
-            "Bonds": [
-                {
-                    "Types": [
-                        "om:standard"
-                    ],
-                    "Pos1": {
-                        "Q": -1,
-                        "R": 2
-                    },
-                    "Pos2": {
-                        "Q": -1,
-                        "R": 1
-                    }
-                },
-                {
-                    "Types": [
-                        "om:standard"
-                    ],
-                    "Pos1": {
-                        "Q": -1,
-                        "R": 1
-                    },
-                    "Pos2": {
-                        "Q": 0,
-                        "R": 0
-                    }
-                },
-                {
-                    "Types": [
-                        "om:standard"
-                    ],
-                    "Pos1": {
-                        "Q": 0,
-                        "R": 0
-                    },
-                    "Pos2": {
-                        "Q": 1,
-                        "R": 0
-                    }
-                }
-            ]
-        },
-        {
-            "Name": "halving_metallurgy_campaign.molecules.winds_of_jupiter",
-            "Atoms": {
                 "0,0": {
                     "Type": "om:tin"
                 },
-                "-1,1": {
-                    "Type": "om:air"
-                },
                 "0,1": {
-                    "Type": "om:fire"
+                    "Type": "om:water"
+                },
+                "1,-1": {
+                    "Type": "om:water"
                 },
                 "1,0": {
-                    "Type": "om:air"
+                    "Type": "om:fire"
                 }
             },
             "Bonds": [
@@ -160,12 +68,25 @@
                         "om:standard"
                     ],
                     "Pos1": {
-                        "Q": 0,
-                        "R": 0
-                    },
-                    "Pos2": {
                         "Q": -1,
                         "R": 1
+                    },
+                    "Pos2": {
+                        "Q": 0,
+                        "R": 1
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": -1
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": -1
                     }
                 },
                 {
@@ -181,6 +102,45 @@
                         "R": 1
                     }
                 },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": -1
+                    }
+                },
+                {
+                    "Types": [
+                        "om:standard"
+                    ],
+                    "Pos1": {
+                        "Q": 0,
+                        "R": 0
+                    },
+                    "Pos2": {
+                        "Q": 1,
+                        "R": 0
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "halving_metallurgy_campaign.molecules.tin_floret",
+            "Atoms": {
+                "0,0": {
+                    "Type":"om:tin"
+                },
+                "1,0": {
+                    "Type": "om:vitae"
+                }
+            },
+            "Bonds": [
                 {
                     "Types": [
                         "om:standard"
@@ -261,10 +221,6 @@
                 },
                 "TopConnected": false,
                 "Textures": [
-                    {
-                        "Primary": "textures/pipelines/vials/generic/empty",
-                        "Secondary": "textures/pipelines/vials/generic/empty"
-                    },
                     {
                         "Primary": "textures/pipelines/vials/generic/empty",
                         "Secondary": "textures/pipelines/vials/generic/empty"

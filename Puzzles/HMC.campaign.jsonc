@@ -98,8 +98,8 @@
                     "Puzzle": "hmc-0-pugano-transformer"
                 },
                 {
-                    "Id": "hmc-0-incenses",
-                    "Name": "halving_metallurgy_campaign.campaign.chapter0.incenses",
+                    "Id": "hmc-0-castor",
+                    "Name": "halving_metallurgy_campaign.campaign.chapter0.castor",
                     "Type": "Puzzle",
                     "Vignette": true,
                     "UnlockRequirement": {
@@ -108,7 +108,7 @@
                     },
                     "Music": "music/Solving7",
                     "Fanfare": "sounds/fanfare_solving1",
-                    "Puzzle": "hmc-0-fragrant-incenses"
+                    "Puzzle": "hmc-0-castor-oil"
                 },
                 {
                     "Id": "hmc-0-dusty",
@@ -117,7 +117,7 @@
                     "Vignette": true,
                     "UnlockRequirement": {
                         "Type": "Single",
-                        "Id": "hmc-0-incenses"
+                        "Id": "hmc-0-castor"
                     },
                     "Music": "music/Story1"
                 }

@@ -9,14 +9,12 @@ Action: Enter, Pier
 Pier: Saverio, I should be the one out of breath.
 Saverio: Going up and down stairs like that -- \*huff\*
 Saverio: Not fun, not fun at all.
-Clara: I'm sorry about all the dust here.
-Pier: Clara, you wouldn't happen have a broom anywhere nearby?
-Clara: If there is one, it'll be in the opposing corner.
+Clara: Apologies for the dust, I can get a custodian over here soon.
 Saverio: Wow, that's a lot of vials just sitting here.
 Saverio: Most of them are filled, who was the last person down here? Do you know?
 Clara: I'm not certain but I can hazard a guess.
-Clara: Want me to go grab him?
+Clara: Want me to go grab him, too?
 Pier: Didn't you say your alchemists were "very busy"?
-Clara: That is true, I'll just tell them you're here.
-Saverio: Shall we discuss the terms before we settle in?
+Clara: That is true, I'll just tell him when we next run into each other.
+Saverio: Shall we discuss the terms?
 Clara: Fine by me.

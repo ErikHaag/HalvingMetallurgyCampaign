@@ -1,0 +1,22 @@
+﻿Clara: Well then, I would love to hire you two.
+Pier: ... But?
+Clara: No buts, well actually one. We don't have any uncrowded laboratories.
+Saverio: Hmm? How many alchemists do you have working for your house?!
+Clara: 3 currently, they just have *a lot* of projects between them.
+Pier: If you're willing to hire us, can we at least lighten their loads a little? As a test, perhaps?
+Clara: I have this transmutation engine that leaked all of its oil after a long cinnabar refinement.
+Clara: The hole has been patched, so if you can make the oil, the engine is yours.
+Pier: This is rather bulky frame, like a kids' drawing made real.
+Pier: It says here it needs a half vial of "Castor Oil"
+Pier: ...Oh dear.
+
+-----------
+
+Pier: It is done, just don't make anything with this engine if you'd want to eat.
+Pier: Not that it would be advised in general.
+Saverio: You're still full of surprises, Pier.
+Pier: I've been around these things for a good 50 years, I ought to know how to maintain them.
+Clara: Excellent work, Alchemist Pugano.
+Clara: I've remembered that we have a reagent storage room in the northwest wing that isn't treaded often, want to carry that engine over?
+Pier: Saverio, ready? 3, 2, 1, up!
+Saverio: Lead the way, Clara.

@@ -14,18 +14,18 @@
             }
         },
         {
-            "Name": "Elemental Lead",
-            "Atoms": {
-                "0,0": {
-                    "Type": "om:lead"
-                }
-            }
-        },
-        {
             "Name": "Elemental Iron",
             "Atoms": {
                 "0,0": {
                     "Type": "om:iron"
+                }
+            }
+        },
+        {
+            "Name": "Elemental Copper",
+            "Atoms": {
+                "0,0": {
+                    "Type": "om:copper"
                 }
             }
         }
