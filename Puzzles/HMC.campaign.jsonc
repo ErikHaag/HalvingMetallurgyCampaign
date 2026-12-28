@@ -25,11 +25,20 @@
                                 "Alignment": "TopEdge",
                                 "Offset": {
                                     "X": 0,
+                                    "Y": 250
+                                },
+                                "Font": "Crimson 12"
+                            },
+                            {
+                                "Section": 1,
+                                "Alignment": "TopEdge",
+                                "Offset": {
+                                    "X": 0,
                                     "Y": 220
                                 }
                             },
                             {
-                                "Section": 1,
+                                "Section": 2,
                                 "Alignment": "TopEdge",
                                 "Offset": {
                                     "X": 0,
@@ -37,7 +46,7 @@
                                 }
                             },
                             {
-                                "Section": 2,
+                                "Section": 3,
                                 "Alignment": "LeftEdge",
                                 "Offset": {
                                     "X": -430,
@@ -45,7 +54,7 @@
                                 }
                             },
                             {
-                                "Section": 3,
+                                "Section": 4,
                                 "Alignment": "BottomEdge",
                                 "Offset": {
                                     "X": 0,
@@ -53,7 +62,7 @@
                                 }
                             },
                             {
-                                "Section": 4,
+                                "Section": 5,
                                 "Alignment": "BottomEdge",
                                 "Offset": {
                                     "X": 0,
