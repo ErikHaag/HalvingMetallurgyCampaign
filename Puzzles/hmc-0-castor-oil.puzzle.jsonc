@@ -209,8 +209,8 @@
                         "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_copper/draining"
                     },
                     {
-                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_salt/full",
-                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/elemental_salt/draining"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/stabilized_vitae/full",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/stabilized_vitae/draining"
                     }
                 ]
             },
@@ -222,12 +222,12 @@
                 "TopConnected": false,
                 "Textures": [
                     {
-                        "Primary": "textures/pipelines/vials/generic/empty",
-                        "Secondary": "textures/pipelines/vials/generic/empty"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/castor_oil/empty",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/castor_oil/filling"
                     },
                     {
-                        "Primary": "textures/pipelines/vials/generic/empty",
-                        "Secondary": "textures/pipelines/vials/generic/empty"
+                        "Primary": "textures/pipelines/vials/halving_metallurgy_campaign/tin_floret/empty",
+                        "Secondary": "textures/pipelines/vials/halving_metallurgy_campaign/tin_floret/filling"
                     }
                 ]
             }

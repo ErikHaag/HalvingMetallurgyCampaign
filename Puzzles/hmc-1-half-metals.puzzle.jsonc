@@ -2,17 +2,9 @@
     "$schema": "https://raw.githubusercontent.com/QuintessentialOM/QuintessentialSchemas/refs/heads/main/puzzle.json",
     "Id": "hmc-1-half-metals",
     "Name": "halving_metallurgy_campaign.campaign.chapter1.half_metals_puzzle",
-    "Permissions": "CoreTools, Purification, Rejection",
+    "Permissions": "CoreTools, Rejection",
     "CustomPermissions": [ "halving_metallurgy:halves", "halving_metallurgy:harmony" ],
     "Inputs": [
-        {
-            "Name": "Elemental Quicksilver",
-            "Atoms": {
-                "0,0": {
-                    "Type": "om:quicksilver"
-                }
-            }
-        },
         {
             "Name": "Elemental Iron",
             "Atoms": {
